@@ -98,14 +98,14 @@ generalization performance.
 
 ### Training and Validation Loss Curves
 
-![Training and Validation Loss](results/loss_curve.png)
+![Training and Validation Loss](results/loss_plots.png)
 
 ### Trained Model Checkpoint
 
 The trained model checkpoint is available in the
 `results/` directory.
 
-[Download trained MiniGPT model](results/minigpt.pt)
+[Download trained MiniGPT model](results/minigpt_5000steps.pt)
 
 The checkpoint can be used for autoregressive text generation
 without retraining the model, provided the architecture,
