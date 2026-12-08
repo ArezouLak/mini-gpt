@@ -86,6 +86,32 @@ python train.py --steps 10 --output checkpoints/smoke
 
 Training saves model weights, configuration and vocabulary to `checkpoints/model.pt` and evaluation losses to `checkpoints/loss.csv` by default. Manual and SDPA implementations use different parameter layouts; train a separate checkpoint for each.
 
+## Training Results
+
+The MiniGPT model was trained from scratch on the Tiny
+Shakespeare dataset using an autoregressive next-token
+prediction objective.
+
+Training and validation losses were monitored throughout
+the training process to evaluate model convergence and
+generalization performance.
+
+### Training and Validation Loss Curves
+
+![Training and Validation Loss](results/loss_curve.png)
+
+### Trained Model Checkpoint
+
+The trained model checkpoint is available in the
+`results/` directory.
+
+[Download trained MiniGPT model](results/minigpt.pt)
+
+The checkpoint can be used for autoregressive text generation
+without retraining the model, provided the architecture,
+tokenizer, and checkpoint format are compatible.
+
+
 ## Text generation
 
 ```bash
